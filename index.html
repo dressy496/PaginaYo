@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sobre mí</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #cce7ff 15%, #ffffff 15% 85%, #cce7ff 85%);
+      color: #333;
+    }
+
+    h1, h2, h3 {
+      color: #2c3e50;
+    }
+
+    header {
+      background: linear-gradient(135deg, #3498db, #2ecc71);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header img {
+      border-radius: 50%;
+      margin-top: 10px;
+      border: 4px solid white;
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      font-weight: bold;
+      color: white;
+    }
+
+    nav a:hover {
+      color: #f1c40f;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    ul {
+      list-style: square;
+      padding-left: 20px;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    footer small {
+      color: #bdc3c7;
+    }
+
+    #intereses img {
+      display: block;
+      margin: 0 auto;
+    }
+
+    #mis-perros table {
+      width: 90%;
+      max-width: 900px;
+      margin: auto;
+      border-collapse: separate;
+      border-spacing: 0 15px; 
+    }
+
+    #mis-perros td {
+      background: #ffffff;
+      padding: 20px;
+      vertical-align: middle;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    #mis-perros td:hover { 
+      transform: translateY(-5px); 
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2); 
+    }
+  </style>
+</head>
+<body>
+
+<header>
+    <h1>Ángel David Herrera Ceceña</h1>
+    <p>Estudiante de ISI y apasionado por la tecnología.</p>
+    <img src="img/yo.jpg" alt="Mi foto" width="150">
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#intereses">Intereses</a>
+      <a href="#mis-perros">Mis perros</a>
+    </nav>
+</header>
+  
+<section id="sobre-mi">
+  <h2>Sobre mí</h2>
+  <p>
+    Tengo 23 años y actualmente curso los últimos semestres de mi carrera. Estoy por concluir mi servicio social y espero finalizar mis estudios en dos semestres más, con la meta de graduarme por promedio.  
+    Mi plan es realizar las prácticas profesionales el próximo semestre y, posteriormente, concluir la carrera mediante una pasantía. Una vez egresado, me gustaría integrarme al área de desarrollo y conseguir un empleo donde pueda aplicar y fortalecer mis conocimientos.
+  </p>
+</section>
+
+<section id="intereses">
+  <h2>Intereses</h2>
+  <ul>
+    <li>Videojuegos</li>
+    <p>
+      Actualmente no dispongo de mucho tiempo para jugar, ya que entre clases, servicio social y un pequeño trabajo no he podido dedicarle el espacio que me gustaría.  
+      Me gustan los retos y tengo una afición por los juegos del género <em>soulslike</em>. Cuando tengo tiempo libre disfruto jugar <strong>Black Myth: Wukong</strong>, un título bastante exigente que me apasiona.
+    </p>
+    <img src="img/wukong.jpeg" alt="Black Myth: Wukong" width="300">
+
+    <li>Viajar</li>
+    <p>
+      Últimamente he tenido la oportunidad de viajar y descubrí que es algo que me encanta. Mi lugar favorito es Mazamitlán.  
+      También me encantaría poder visitar Chiapas, ya que he oído que producen muy buen café y soy un amante del café.
+    </p>
+    <img src="img/mazamitlan.jpg" alt="Mazamitlán" width="300">
+
+    <li>Personaje favorito</li>
+    <p>
+      Mi personaje favorito es <strong>Charmander</strong> de la saga de videojuegos <em>Pokémon</em>. Cuando vi el anime me gustó su personalidad y me encanta su diseño.
+    </p>
+
+    <div class="tenor-gif-embed" data-postid="16189806743405656732" data-share-method="host" data-aspect-ratio="1.13402" data-width="50%">
+      <a href="https://tenor.com/view/charmander-chases-tail-pokemon-nintendo-gif-16189806743405656732">Charmander Chases Tail Sticker</a> from 
+      <a href="https://tenor.com/search/charmander-stickers">Charmander Stickers</a>
+    </div> 
+    <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+  </ul>
+</section>
+
+<section id="mis-perros">
+  <h2>Mis perros</h2>
+  <table>
+    <tr>
+      <td>
+        <h3>Capuchino</h3>
+        <p>Es un pitbull muy juguetón, tiene apenas dos meses y medio y es el más pequeño de todos.</p>
+      </td>
+      <td>
+        <img src="img/capuchino.jpg" alt="Capuchino" width="100">
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>Coffe</h3>
+        <p>Es un cocker de 8 años. Como está en su etapa adulta, ya es más tranquilo y suele molestarse fácilmente.</p>
+      </td>
+      <td>
+        <img src="img/coffe.jpg" alt="Coffe" width="100">
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>Nina</h3>
+        <p>Fue una cruza que rescatamos de la calle el Día de la Independencia. Actualmente tiene 5 años desde que falleció y ha sido la perrita más noble que he conocido.</p>
+      </td>
+      <td>
+        <img src="img/nina.jpg" alt="Nina" width="100">
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>Kira</h3>
+        <p>Es hija de Nina y le tengo un gran cariño porque se parece mucho a ella.</p>
+      </td>
+      <td>
+        <img src="img/kira.jpg" alt="Kira" width="100">
+      </td>
+    </tr>
+  </table>
+</section>
+
+<footer>
+  <p><small>&copy; 2025 Ángel David Herrera Ceceña. Página hecha con HTML y CSS.</small></p>
+</footer>
+
+</body>
+</html>
